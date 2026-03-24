@@ -67,7 +67,7 @@ workspaces:
   #region Solaris 
     # 1 = 4K
     # 2 = 16:9 Laptop
-    #   = 9:16 L
+    # . = 9:16 L
     # 3 = 9:16 R
   - name: '1'
     bind_to_monitor: 1
@@ -76,7 +76,7 @@ workspaces:
   - name: '3'
     bind_to_monitor: 1
   - name: '4'
-  # bind_to_monitor: ...
+  # bind_to_monitor: .
   - name: '5'
     bind_to_monitor: 3
   - name: '6'
