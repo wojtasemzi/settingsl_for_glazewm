@@ -64,44 +64,44 @@ window_behavior:
 
 #region workspaces
 workspaces:
-  #region Solaris 
-    # 1 = 4K
-    # 2 = 16:9 Laptop
-    # . = 9:16 L
-    # 3 = 9:16 R
-  - name: '1'
-    bind_to_monitor: 1
-  - name: '2'
-    bind_to_monitor: 1
-  - name: '3'
-    bind_to_monitor: 1
-  - name: '4'
-  # bind_to_monitor: .
-  - name: '5'
-    bind_to_monitor: 3
-  - name: '6'
-    bind_to_monitor: 2
-  - name: '0'
-    bind_to_monitor: 2
-  #endregion
-  #region Zbyszek theTinyHouse
-    # 1 = 21:9
-    # 2 = 16:9 Laptop
-    # 3 = 4K
+  # #region Solaris 
+  #   # 1 = 4K
+  #   # 2 = 16:9 Laptop
+  #   # . = 9:16 L
+  #   # 3 = 9:16 R
   # - name: '1'
-  #   bind_to_monitor: 3
+  #   bind_to_monitor: 1
   # - name: '2'
-  #   bind_to_monitor: 3
+  #   bind_to_monitor: 1
   # - name: '3'
-  #   bind_to_monitor: 3
+  #   bind_to_monitor: 1
   # - name: '4'
-  #   bind_to_monitor: 1
+  # # bind_to_monitor: .
   # - name: '5'
-  #   bind_to_monitor: 1
+  #   bind_to_monitor: 3
   # - name: '6'
   #   bind_to_monitor: 2
   # - name: '0'
   #   bind_to_monitor: 2
+  # #endregion
+  #region Zbyszek theTinyHouse
+    # 1 = 21:9
+    # 2 = 16:9 Laptop
+    # 3 = 4K
+  - name: '1'
+    bind_to_monitor: 3
+  - name: '2'
+    bind_to_monitor: 3
+  - name: '3'
+    bind_to_monitor: 3
+  - name: '4'
+    bind_to_monitor: 1
+  - name: '5'
+    bind_to_monitor: 1
+  - name: '6'
+    bind_to_monitor: 2
+  - name: '0'
+    bind_to_monitor: 2
   #endregion
 #endregion
 
