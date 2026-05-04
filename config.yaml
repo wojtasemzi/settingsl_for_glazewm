@@ -126,6 +126,11 @@ window_rules:
         window_class: { not_regex: 'PPTFrameClass' }
 
       - window_process: { equals: 'msrdc' }
+
+    #region FreeCAD
+      - window_title: { equals: 'Insert Length'}
+    #endregion
+
 #endregion
 #region keybindings
   #region focus
