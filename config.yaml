@@ -42,8 +42,8 @@ window_effects:
     hide_title_bar:
       enabled: false
     corner_style:
-      enabled: false
-      style: 'square'
+      enabled: true
+      style: 'small_rounded'
     transparency:
       enabled: false
 
