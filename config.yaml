@@ -128,7 +128,22 @@ window_rules:
       - window_process: { equals: 'msrdc' }
 
     #region FreeCAD
-      - window_title: { equals: 'Insert Length'}
+      - window_process: { equals: 'freecad'}
+        window_title: { equals: 'Active Body Required'}
+      - window_process: { equals: 'freecad'}
+        window_title: { regex: '(Insert [A-Z])\w+'}
+      # - window_process: { equals: 'freecad'}
+      #   window_title: { regex: 'Insert Angle'}
+      # - window_process: { equals: 'freecad'}
+      #   window_title: { equals: 'Insert Diameter'}
+      # - window_process: { equals: 'freecad'}
+      #   window_title: { equals: 'Insert Length'}
+      # - window_process: { equals: 'freecad'}
+      #   window_title: { equals: 'Insert Radius'}
+      - window_process: { equals: 'freecad'}
+        window_title: { equals: 'Expression Editor'}
+      - window_process: { equals: 'freecad'}
+        window_title: { equals: 'Document Recovery'}
     #endregion
 
 #endregion
