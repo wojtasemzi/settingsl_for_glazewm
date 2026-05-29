@@ -143,8 +143,7 @@ window_rules:
       - window_process: { equals: 'freecad'}
         window_title: { equals: 'Expression Editor'}
       - window_process: { equals: 'freecad'}
-        window_title: { equals: 'Document Recovery'}
-    #endregion
+        window_title: { equals: 'Document Recovery'} #endregion
 
 #endregion
 #region keybindings
