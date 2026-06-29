@@ -165,10 +165,12 @@ keybindings:
   - commands: ['focus --workspace 0']
     bindings: ['alt+0']
 
+  - commands: ['focus --prev-active-workspace']
+    bindings: ['alt+a']
   - commands: ['focus --next-active-workspace']
     bindings: ['alt+s']
-  - commands: ['focus --prev-active-workspace']
-    bindings: ['alt+a'] 
+  - commands: ['focus --recent-workspace']
+    bindings: ['alt+d']
   #endregion
   #region move
   - commands: ['move --direction left']
@@ -194,6 +196,13 @@ keybindings:
     bindings: ['alt+shift+6']
   - commands: ['move --workspace 0', 'focus --workspace 0']
     bindings: ['alt+shift+0']
+
+  - commands: ['move --prev-active-workspace', 'focus --prev-active-workspace']
+    bindings: ['shift+alt+a']
+  - commands: ['move --next-active-workspace', 'focus --next-active-workspace']
+    bindings: ['shift+alt+s']
+  - commands: ['move --recent-workspace', 'focus --recent-workspace']
+    bindings: ['shift+alt+d']
   #endregion
   #region resize
   - commands: ['resize --width -2%']
