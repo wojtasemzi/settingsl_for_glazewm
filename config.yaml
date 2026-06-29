@@ -203,13 +203,13 @@ keybindings:
   #endregion
   #region resize
   - commands: ['resize --width -2%']
-    bindings: ['alt+7']
+    bindings: ['shift+alt+7']
   - commands: ['resize --width +2%']
-    bindings: ['alt+9']
+    bindings: ['shift+alt+9']
   - commands: ['resize --height +2%']
-    bindings: ['alt+8']
+    bindings: ['shift+alt+8']
   - commands: ['resize --height -2%']
-    bindings: ['alt+,']
+    bindings: ['shift+alt+,']
   #endregion
   # Disables window management and all other keybindings until alt+shift+p
   # is pressed again.
