@@ -98,7 +98,7 @@ workspaces:
   # - name: '0'
   #   bind_to_monitor: 2
   #endregion
-  #region 1 Monitor
+  #region 1 Monitor <--
   - name: '1'
   - name: '2'
   - name: '3'
